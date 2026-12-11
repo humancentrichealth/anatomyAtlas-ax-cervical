@@ -1,0 +1,9 @@
+{
+  "job": "AX-CERVICAL",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cervical:adult-reference:female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Complete C1\u2013C7 procedural female-reference bony teaching column in a common metric lordotic pose. Includes an atlas ring, axis dens, lower cervical posterior and uncinate morphology, central vertebral canal and paired osseous transverse holes.",
+  "openScope": "Osseous routes and interlevel exits are open to surrounding space. Their aperture geometry carries no assumed continuity of a vessel wall, nerves, discs, perfusion or physiologic motion. The C7 holes have no claim of usual vertebral-artery transmission. Individual donor correspondence, cartilage contact, soft tissues and clinical or visitor release are open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\ax-cervical-c1-c7-column-r2"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "vertebral_spine",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6466,
+      0.5869,
+      0.496
+    ],
+    "p10_srgb": [
+      0.3843,
+      0.3137,
+      0.2196
+    ],
+    "p90_srgb": [
+      0.8706,
+      0.8275,
+      0.749
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1735,
+    "deoxyhemoglobin_fraction": 0.0334,
+    "bilirubin_biliverdin_fraction": 0.0314,
+    "hydroxyapatite_mineral_fraction": 0.5266,
+    "melanin_lipofuscin_fraction": 0.1237,
+    "water_collagen_scattering_fraction": 0.4326
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}

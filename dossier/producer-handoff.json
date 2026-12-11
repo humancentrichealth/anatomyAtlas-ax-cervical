@@ -1,0 +1,721 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "wave": 73,
+  "job": "AX-CERVICAL",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cervical:adult-reference:female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2:r2",
+  "producer": "w73-p1-ax-cervical-c1-c7-column",
+  "candidateRun": "canonical",
+  "packageRoot": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2",
+  "scope": "Complete C1\u2013C7 procedural female-reference bony teaching column in a common metric lordotic pose. Includes an atlas ring, axis dens, lower cervical posterior and uncinate morphology, central vertebral canal and paired osseous transverse holes.",
+  "openScope": "Osseous routes and interlevel exits are open to surrounding space. Their aperture geometry carries no assumed continuity of a vessel wall, nerves, discs, perfusion or physiologic motion. The C7 holes have no claim of usual vertebral-artery transmission. Individual donor correspondence, cartilage contact, soft tissues and clinical or visitor release are open.",
+  "candidateMember": "outputs/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.10d",
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.hmc",
+    "sha256": "e8cdf931150fd6ad43e34969bed151122e241fa74659d5fe6b72b66876e58e0b",
+    "bytes": 14568518
+  },
+  "nativeLeaf": {
+    "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.10d",
+    "sha256": "33081b7b503cc85087515398b4db24b97ae82b0cfb439c434e9b34d1ee3aaa23",
+    "bytes": 950976
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/strict/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.hmc",
+    "sha256": "e8cdf931150fd6ad43e34969bed151122e241fa74659d5fe6b72b66876e58e0b",
+    "bytes": 14568518
+  },
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/selection.json",
+    "sha256": "c644cb4cc491fb77e9a3e23a19752df6a1d1b63ca91360d7775974729b35aeeb",
+    "bytes": 6123
+  },
+  "reopenMatch": true,
+  "sections": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "midsagittal-c1-c7-column": {
+      "selected": "midsagittal-c1-c7-column-oblique-c4-72deg",
+      "planeAbcd": [
+        0.30901699437494745,
+        0.9510565162951535,
+        0.0,
+        0.05516127794511891
+      ],
+      "angleDegrees": 72.0,
+      "referenceDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/sections-native/export/sections/midsagittal-c1-c7-column.json",
+        "sha256": "4d38f6a64e98e2fd220b99acf7736cc3bb9afe623cc68d74cd2394e9d6abb325",
+        "bytes": 986
+      },
+      "referencePlane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "referenceWallTriangles": 7010,
+      "referenceNeutralLumenTriangles": 0,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/local-fields/sagittal/export/sagittal-section-source.10d",
+        "sha256": "844f2d3df6967975e3f77f251698d45f2f1005b38909f4cf58f051fa88f9e69d",
+        "bytes": 245632
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/sections-native/export/sections/midsagittal-c1-c7-column-oblique-c4-72deg.json",
+        "sha256": "e0187c5d9c33eae60f3590f7138ba064beaa6b70303dee476cf99d1c72ec307b",
+        "bytes": 1365
+      },
+      "wallTriangles": 6836,
+      "lumenTriangles": 9338,
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:cervical:adult-reference:female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2:r2#cervical-c1-c7-vertebral-canal-lumen",
+      "actualMatchedContours": [
+        {
+          "localAreaMm2": 272.4881860890633,
+          "wholeAreaMm2": 272.8424603321046,
+          "relativeDifference": 0.0012984571485322404,
+          "centroidRegistrationMm": 0.0001603921235227362,
+          "wholeCentreM": [
+            2.6239574795516406e-06,
+            -0.05800085257546719,
+            -0.0016082952368494051
+          ]
+        }
+      ],
+      "densTissueIslandsMm2": [],
+      "registration": "The localized field follows measured native aperture boundaries in the full primary metric chart. All additional whole-field contours remain neutral."
+    },
+    "coronal-bilateral-transverse-foramina": {
+      "selected": "coronal-bilateral-transverse-foramina-oblique-c5-72deg",
+      "planeAbcd": [
+        0.0,
+        0.9510565162951535,
+        0.30901699437494745,
+        0.07395920020869233
+      ],
+      "angleDegrees": 72.0,
+      "referenceDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/sections-native/export/sections/coronal-bilateral-transverse-foramina.json",
+        "sha256": "0e06e79cb95af28263c39d83cadf058ded1629b6a3f16c9e3cdd635ced39272b",
+        "bytes": 990
+      },
+      "referencePlane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0038
+      ],
+      "referenceWallTriangles": 8234,
+      "referenceNeutralLumenTriangles": 0,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/local-fields/coronal/export/coronal-section-source.10d",
+        "sha256": "6b1a9dfda174f139b0356c0305e887895c3a0ec7e660fa64c7f11e0189230e97",
+        "bytes": 256640
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/sections-native/export/sections/coronal-bilateral-transverse-foramina-oblique-c5-72deg.json",
+        "sha256": "3d9dcf5c03d7bdf49895589473bc74dec1684a7eb67890c0c3379be2f7a5a477",
+        "bytes": 1380
+      },
+      "wallTriangles": 5074,
+      "lumenTriangles": 1902,
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:cervical:adult-reference:female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2:r2#cervical-bilateral-transverse-foraminal-conduit-lumen",
+      "actualMatchedContours": [
+        {
+          "localAreaMm2": 35.09922475279097,
+          "wholeAreaMm2": 35.138667463615484,
+          "relativeDifference": 0.0011224873813259408,
+          "centroidRegistrationMm": 9.784845104964538e-05,
+          "wholeCentreM": [
+            -0.019097873845194308,
+            -0.07899691321240714,
+            0.003790499844642674
+          ]
+        },
+        {
+          "localAreaMm2": 35.09989276698268,
+          "wholeAreaMm2": 35.13793748775379,
+          "relativeDifference": 0.0010827249261391825,
+          "centroidRegistrationMm": 0.00011733903642638737,
+          "wholeCentreM": [
+            0.01909782430807556,
+            -0.07899694677027227,
+            0.0037906031251317652
+          ]
+        }
+      ],
+      "densTissueIslandsMm2": [],
+      "registration": "The localized field follows measured native aperture boundaries in the full primary metric chart. All additional whole-field contours remain neutral."
+    },
+    "axial-atlas-axis-odonto-arch": {
+      "selected": "axial-atlas-axis-odonto-arch",
+      "planeAbcd": [
+        0.0,
+        1.0,
+        0.0,
+        0.0017
+      ],
+      "angleDegrees": 0.0,
+      "referenceDescriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/sections-native/export/sections/axial-atlas-axis-odonto-arch-full-control.json",
+        "sha256": "6dd1d4cbf5c41ea047a6640b2caa7a1cf1b41a60a217707e7eab41adc226611b",
+        "bytes": 1317
+      },
+      "referencePlane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0017
+      ],
+      "referenceWallTriangles": 6430,
+      "referenceNeutralLumenTriangles": 4290,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/local-fields/atlas/export/atlas-section-source.10d",
+        "sha256": "5d648b9d898cdc1e9bc6d303a9e9aaf94d8e58abf69ab959b154bda3a5a2897a",
+        "bytes": 260864
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/attempt-a/sections-native/export/sections/axial-atlas-axis-odonto-arch.json",
+        "sha256": "8f4742ef589fdc270fecd67bed8aecf0ab9288b202753fedcf17872dbc3835ab",
+        "bytes": 1320
+      },
+      "wallTriangles": 4190,
+      "lumenTriangles": 7396,
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:cervical:adult-reference:female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2:r2#cervical-c1-c7-vertebral-canal-lumen",
+      "actualMatchedContours": [
+        {
+          "localAreaMm2": 759.8710413087,
+          "wholeAreaMm2": 760.62572556025,
+          "relativeDifference": 0.0009921887022610247,
+          "centroidRegistrationMm": 6.493481302576336e-05,
+          "wholeCentreM": [
+            -1.396596869828651e-07,
+            -0.0017,
+            0.00037033055905570954
+          ]
+        }
+      ],
+      "densTissueIslandsMm2": [
+        34.96153390075
+      ],
+      "registration": "The localized field follows measured native aperture boundaries in the full primary metric chart. All additional whole-field contours remain neutral."
+    }
+  },
+  "meshTriangleCount": 66536,
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/author.py",
+      "sha256": "ef251776f9306df0a6e1b73387e4d627543b03b3b8936d27d22e563462744491",
+      "bytes": 33253
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/authorship.n3",
+      "sha256": "160ea6720f8b5949ca4c49fbc3dd23c668c2aaf7a8ca85a4ab1f64f9dbdab997",
+      "bytes": 492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element-compile.log",
+      "sha256": "4715802090f6d873210442b1d6521971b230da31680c4e17cab5ae64ea2d4d8e",
+      "bytes": 833
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element-levels.log",
+      "sha256": "b4f3aa045708b04f94990a81195204baad1b61fd32d4bd79ecdf9aacf2356355",
+      "bytes": 2964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element-openings.log",
+      "sha256": "170be9e40d98c9af23ada40433581d2a2cd62453c8b1607e419e1231159a7488",
+      "bytes": 1153
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element.n3",
+      "sha256": "fb12c8e65785baa2aff03f94f22b0b58a173092f708b1d0b117bdf9fda6797ab",
+      "bytes": 14926
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element.q42",
+      "sha256": "467a7e18589ed3c427c8b3587b15e6738e3b04ca0e068b8472786b9bbac11b3a",
+      "bytes": 5836
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element.shacl.ttl",
+      "sha256": "67fb64698b53554e432d895ea34c4b111605a75462168546f2c328e46c363171",
+      "bytes": 350
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/element.shex",
+      "sha256": "d2f3bd357b739e5790a26165b3404e6e110dab73dc7e13aae5d5ce36a27d7a26",
+      "bytes": 200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/atlas.vibe",
+      "sha256": "78cb67c6d004c36d9440f73aaedf4680102785f72c2908428229a24dfdf3c31c",
+      "bytes": 58173
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/ax-cervical-c1-c7-column-r2-author.py",
+      "sha256": "ef251776f9306df0a6e1b73387e4d627543b03b3b8936d27d22e563462744491",
+      "bytes": 33253
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/ax-cervical-c1-c7-column-r2-package.py",
+      "sha256": "de19312a30a8b0c87c9b73179f7aa30ac4857df5dde4055cc0b61f2a0d9cd44e",
+      "bytes": 15166
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/coronal.vibe",
+      "sha256": "e6fa9e32e686dc246a962e6e2514dd514348e949545d7d0fa05bcac2a3610ef5",
+      "bytes": 106339
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/field_controls.py",
+      "sha256": "1ee4dbd846f9709a9264038b7be8b64336a9ca8142b3c19664c60f7cc684fb6f",
+      "bytes": 2978
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/lower_pose.py",
+      "sha256": "09d2f5b50094603b33d1901f2ebd3e5fde7ad8b655b1eb1c6c7c5d337925ad5f",
+      "bytes": 2267
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/sagittal.vibe",
+      "sha256": "8411bde066d90383cd3b20e1a8014dc277119e4c94746b0bf946cd6da170f181",
+      "bytes": 54913
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/sample-field.cjs",
+      "sha256": "d08314785abafaacee503391596a762aaec197827bdbd89de28deb117666ba6f",
+      "bytes": 6700
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/sections-native-source.vibe",
+      "sha256": "edc41490a63c61f00fc61722beba247a027a2421dba35508e1b9aececb1ab1f0",
+      "bytes": 3865
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authoring/whole-fields-source.vibe",
+      "sha256": "7cd81a73f2dfb282e9148295b8aebeeeaefd9c856c269f015006449eebb4709a",
+      "bytes": 6047
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/authorship.n3",
+      "sha256": "160ea6720f8b5949ca4c49fbc3dd23c668c2aaf7a8ca85a4ab1f64f9dbdab997",
+      "bytes": 492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/diagnostics/exact-native-r56.sdf",
+      "sha256": "c72ed3f99dee5ae223f35e7dec77d87e694bb785d58d33fa601a655a4a2a6dab",
+      "bytes": 702500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/element.n3",
+      "sha256": "fb12c8e65785baa2aff03f94f22b0b58a173092f708b1d0b117bdf9fda6797ab",
+      "bytes": 14926
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/element.q42",
+      "sha256": "467a7e18589ed3c427c8b3587b15e6738e3b04ca0e068b8472786b9bbac11b3a",
+      "bytes": 5836
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/element.shacl.ttl",
+      "sha256": "67fb64698b53554e432d895ea34c4b111605a75462168546f2c328e46c363171",
+      "bytes": 350
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/element.shex",
+      "sha256": "d2f3bd357b739e5790a26165b3404e6e110dab73dc7e13aae5d5ce36a27d7a26",
+      "bytes": 200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.10d",
+      "sha256": "33081b7b503cc85087515398b4db24b97ae82b0cfb439c434e9b34d1ee3aaa23",
+      "bytes": 950976
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.n3",
+      "sha256": "b0ba3cd51e374b59695470d6225f40329deba4748adf724d3640cc75b919d4fa",
+      "bytes": 15475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.q42",
+      "sha256": "6803a98e95adb442b5cadb9ded713a190cb0e6913aa4bb1153dc10af4c93e7b5",
+      "bytes": 6282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.sdfb",
+      "sha256": "abcdb905d39e42fff898501b9441750fbefdb5d279c1da8b06f8f898f0860320",
+      "bytes": 343360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c1.10d.source",
+      "sha256": "d5ad52240cb6a6d5647152c52858deaded4c6ce9d7f856f67a609c05ad9a87f2",
+      "bytes": 59520
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c2.10d.source",
+      "sha256": "321edbdb0517fbaad274bb624fb19cf3e3a6e6e5edffa24f20b537e5cddc728f",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c3.10d.source",
+      "sha256": "b585619046d0ff2763bddb89b2199dbff7cc30e63a21541bd47d8b01ab78fce8",
+      "bytes": 63744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c4.10d.source",
+      "sha256": "0bd5f8cb8f68412cbf8aa548458260ed8c1cb60ecfdd2731bee3ad4d7f845dac",
+      "bytes": 61888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c5.10d.source",
+      "sha256": "634d5ea9b25775c4c4080283807aa9474a4bed4f8852034a70e11eee4cd83914",
+      "bytes": 65152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c6.10d.source",
+      "sha256": "608c4f2600513976dcc286300cc4163b3439ee329b8950f0e426da659398f587",
+      "bytes": 68032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/historical/c7.10d.source",
+      "sha256": "3f32134ffaa9da401046fa1fc9741ba58e4610589de2572ba166a04f355af548",
+      "bytes": 64000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "2574305ffbcfce5297761d1168eb28caf6a73ea5faf76779e4ce18cb3430f1a3",
+      "bytes": 860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/motion/cervical-c4-pitch-one-degree-archetype.10d",
+      "sha256": "98799e9a2f91d65c6af92ed07e250b3c1f8ec5eb5bd1ef4f83efe5b7491d228f",
+      "bytes": 602944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/motion/cervical-rotation-five-degrees-archetype.10d",
+      "sha256": "59dd3c632cb0377f276e647f6e4558a082e69673ebb0875b5cfd4905e97b2f5a",
+      "bytes": 602880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/native-section-matrix.json",
+      "sha256": "054c988b5960df7836376635df61b3aef6cf0f5286eddb18ed8d4f5c9fd6002b",
+      "bytes": 7154
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/ontology-readback.json",
+      "sha256": "6df23d5490f5e5c674c6b9141b593cb6eb84c5b40348aae4bde6107749915e0c",
+      "bytes": 3802
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "af050c40d60e2d1664877d4d8aa66915446752fddb4ec19e74c357c57acd3f6c",
+      "bytes": 314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/atlas-section-source.10d",
+      "sha256": "5d648b9d898cdc1e9bc6d303a9e9aaf94d8e58abf69ab959b154bda3a5a2897a",
+      "bytes": 260864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/atlas.sdfb",
+      "sha256": "60b370e151802f8baacf33cf302722391a6653068e27e0195656783d23123a2e",
+      "bytes": 235072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/coronal-section-source.10d",
+      "sha256": "6b1a9dfda174f139b0356c0305e887895c3a0ec7e660fa64c7f11e0189230e97",
+      "bytes": 256640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/coronal.sdfb",
+      "sha256": "7841d0f0db80a55a4ffb4adf8258309e266b4bade0501ec6bc0264a92bcbb3a9",
+      "bytes": 212032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/sagittal-section-source.10d",
+      "sha256": "844f2d3df6967975e3f77f251698d45f2f1005b38909f4cf58f051fa88f9e69d",
+      "bytes": 245632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/sagittal.sdfb",
+      "sha256": "dcc2588668b92e7c49600f00999a50488b2bbe2b7626b554ebb2953ea3d1292e",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/registered/whole-section-source.10d",
+      "sha256": "a5ec35766003c68bf11e58689bfd3ff050231c59ea668422f287ee7fbd1571fa",
+      "bytes": 946176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/axial-atlas-axis-odonto-arch-full-control.json",
+      "sha256": "6dd1d4cbf5c41ea047a6640b2caa7a1cf1b41a60a217707e7eab41adc226611b",
+      "bytes": 1317
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/axial-atlas-axis-odonto-arch.json",
+      "sha256": "8f4742ef589fdc270fecd67bed8aecf0ab9288b202753fedcf17872dbc3835ab",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/coronal-bilateral-transverse-foramina-oblique-c5-72deg.json",
+      "sha256": "3d9dcf5c03d7bdf49895589473bc74dec1684a7eb67890c0c3379be2f7a5a477",
+      "bytes": 1380
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/coronal-bilateral-transverse-foramina-oblique-c5-76deg.json",
+      "sha256": "9065b7c7832bf1e99bbaef3b9d1bd3440f450eb124ec8afa32166adcbd51b713",
+      "bytes": 1380
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/coronal-bilateral-transverse-foramina-oblique-c5-80deg.json",
+      "sha256": "6ec5bdc907194d80b1dcc3ba35b2b396b581c9c3cfa64c3a1011288841ea24ac",
+      "bytes": 1379
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/coronal-bilateral-transverse-foramina-oblique-c5-84deg.json",
+      "sha256": "dd892cf25799c7508fce3f91dc2aac2276626357955f978e20b19385d0481aff",
+      "bytes": 1380
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/coronal-bilateral-transverse-foramina-oblique-c5-88deg.json",
+      "sha256": "f82ed3954ec6ac9e4035880073af2904aae1cad7453d2eb32d05257777b389e9",
+      "bytes": 1380
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/coronal-bilateral-transverse-foramina.json",
+      "sha256": "0e06e79cb95af28263c39d83cadf058ded1629b6a3f16c9e3cdd635ced39272b",
+      "bytes": 990
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/midsagittal-c1-c7-column-oblique-c4-72deg.json",
+      "sha256": "e0187c5d9c33eae60f3590f7138ba064beaa6b70303dee476cf99d1c72ec307b",
+      "bytes": 1365
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/midsagittal-c1-c7-column-oblique-c4-76deg.json",
+      "sha256": "2cbf6183b6f1f32213e41be61fe3208a8dd2fc66ad3024a97ead14b86038d473",
+      "bytes": 1364
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/midsagittal-c1-c7-column-oblique-c4-80deg.json",
+      "sha256": "c9938c39379ff4408b14bdd1bde0815119912865def8e7529ef7203cbc1e1655",
+      "bytes": 1365
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/midsagittal-c1-c7-column-oblique-c4-84deg.json",
+      "sha256": "2814b93f0e31874441c97d113599363e331e66c0274e4b5bfed6fbd6f4f9882b",
+      "bytes": 1364
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/midsagittal-c1-c7-column-oblique-c4-88deg.json",
+      "sha256": "329070169f6f4ff007333bc351be273b06b4b5a03706a19f0009a879f72ac6b4",
+      "bytes": 1364
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/sections/midsagittal-c1-c7-column.json",
+      "sha256": "4d38f6a64e98e2fd220b99acf7736cc3bb9afe623cc68d74cd2394e9d6abb325",
+      "bytes": 986
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/semantic-parity.json",
+      "sha256": "baefc904e56cd342269035c83c6453f47d6c0e95c49954c1162d44c0c2c3ad49",
+      "bytes": 8587
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/species.md",
+      "sha256": "46e19e1a5946c8e6f35f2988e9f0eb5cae92a7b5e7c3a866362ae7966302c909",
+      "bytes": 1092
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/axial-levels.json",
+      "sha256": "49a1d2e5fb947b381b2310d87bff86963e73d58467e79b355a9cf7ec2ec8676e",
+      "bytes": 5764
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/cardinal-physical-contours.json",
+      "sha256": "e0d2c2e3fab681736e5029943d829421266187d2639afc8cd7a51a40f6792bd5",
+      "bytes": 363906
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/exact-native-r56-control-inputs.json",
+      "sha256": "1fcec16b5e2bee4bea567b9b92992382beb7520ccd31f5d77835441ccd1e1cda",
+      "bytes": 3521
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/exact-native-r56-controls.json",
+      "sha256": "e43f371e0b7983dfcdefbcac9ea8e01f2c7585fedea5dd40845eeedb1280a959",
+      "bytes": 13735
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/lordosis-rotation-and-landmarks.json",
+      "sha256": "68f57f52a7b51aef5b8dd7298aeb38b7378cf56addd0f1f852706151e24b4422",
+      "bytes": 3729
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/native-r56-independent-comparison.json",
+      "sha256": "329540f45ae1732cf64b8d5d8cac3b6fecf9e3623adc888d50e8a191b7cde1cd",
+      "bytes": 16847
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/physical-intersections.json",
+      "sha256": "f3aecd84bc3d88c00e48011acbc05ec1384d8c5e3d378f6192e33efbe4c74ac4",
+      "bytes": 1718
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/registration.json",
+      "sha256": "777d4b04f38cae546a765a8b988dca51706fa5826dc7656549774ad9a0dfe52d",
+      "bytes": 6063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/signed-physical-routes.json",
+      "sha256": "d0db0fcde66056498523afe8a5b9985813c92ba593e62b86377eac8318b483a6",
+      "bytes": 84121
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/export/verification/subaxial-pitch-execution.json",
+      "sha256": "aab438563b382930f5b536c61bef8850b40e0cdda73c1d8e207861d79e094e01",
+      "bytes": 2218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2-compile.log",
+      "sha256": "7f539ab14ff2c17015cf758b132c72a3fd6d72b8daf3cc740d35f5d5ba8d7984",
+      "bytes": 1233
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2-levels.log",
+      "sha256": "31e66afa3f21df0172335f6dcd703d17c405cd10ad1db95fc358b34a79d70edc",
+      "bytes": 3064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2-openings.log",
+      "sha256": "8a18c74c04a937a33b9ae39319813e6a540cbdc557465af6d57302800094f0e2",
+      "bytes": 1253
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.hmc",
+      "sha256": "e8cdf931150fd6ad43e34969bed151122e241fa74659d5fe6b72b66876e58e0b",
+      "bytes": 14568518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.n3",
+      "sha256": "b0ba3cd51e374b59695470d6225f40329deba4748adf724d3640cc75b919d4fa",
+      "bytes": 15475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.q42",
+      "sha256": "6803a98e95adb442b5cadb9ded713a190cb0e6913aa4bb1153dc10af4c93e7b5",
+      "bytes": 6282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/manifest.q42.yaml",
+      "sha256": "2574305ffbcfce5297761d1168eb28caf6a73ea5faf76779e4ce18cb3430f1a3",
+      "bytes": 860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/model-validation.json",
+      "sha256": "5b2d751cbfb74ce71f667cb739f87c6adaa7f803ec740928705daf55beb05ddf",
+      "bytes": 5184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/native-section-matrix.json",
+      "sha256": "054c988b5960df7836376635df61b3aef6cf0f5286eddb18ed8d4f5c9fd6002b",
+      "bytes": 7154
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/native-verification.json",
+      "sha256": "c7a16d2da1140b45b34e16b1db7617808ae573c2a4e9eb2bf013b666fb1ead9d",
+      "bytes": 9054
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/ontology-readback.json",
+      "sha256": "6df23d5490f5e5c674c6b9141b593cb6eb84c5b40348aae4bde6107749915e0c",
+      "bytes": 3802
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/partonomy-rules.n3",
+      "sha256": "af050c40d60e2d1664877d4d8aa66915446752fddb4ec19e74c357c57acd3f6c",
+      "bytes": 314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "592d50e952a91c70c022379c5485abc314ed971506a92ca1f4107b85f622566e",
+      "bytes": 559652
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/preview/index.html",
+      "sha256": "c4b57cf9076ec7d9e9fc802d99a9e78643bffc8502ac99b44256d2d82d66e240",
+      "bytes": 2047555
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/preview/review-receipt.json",
+      "sha256": "e9feaaa1bf6a3c8a895808c32e0ef46edfee3692bca8718859d43b64b0af654a",
+      "bytes": 3967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "4fc8b4429a754e373c24cebb2fcb56e609a5f6bd421291f0e2ffb3e31cd31f56",
+      "bytes": 410459
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "f75441a4256d9b6d3b85862879c6aeabeb7b6b350a2f8d2f99decd5e39e403e1",
+      "bytes": 548243
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/preview.log",
+      "sha256": "a34066440615ad3b209a386d13ac810f75d0f35314c1f2fea320673c155da133",
+      "bytes": 126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/produce.log",
+      "sha256": "b6f5e8950b7a16813e41b9d01d24532b753db512f4b6f003d7e488639c3552ce",
+      "bytes": 429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/reopen.log",
+      "sha256": "58605637ac1e2bc31b62db4df1d3feafc3b0e2a34e94552e842a39281825271b",
+      "bytes": 443
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/semantic-parity.json",
+      "sha256": "baefc904e56cd342269035c83c6453f47d6c0e95c49954c1162d44c0c2c3ad49",
+      "bytes": 8587
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/source.vibe",
+      "sha256": "7a38b21850502e1a4516f2ab7173d5d11feca7c52fe9a3d33b0f15b821ae0aff",
+      "bytes": 5298
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/species.md",
+      "sha256": "46e19e1a5946c8e6f35f2988e9f0eb5cae92a7b5e7c3a866362ae7966302c909",
+      "bytes": 1092
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/strict/female-c1-to-c7-articulated-cervical-column-atlas-axis-dens-uncinate-and-bilateral-transverse-foramina-skl2.hmc",
+      "sha256": "e8cdf931150fd6ad43e34969bed151122e241fa74659d5fe6b72b66876e58e0b",
+      "bytes": 14568518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/canonical/verify.log",
+      "sha256": "90262291f69aaa4b4887cc0b8869421410df0ac3ac05ab6a6580f93cfa8d44fd",
+      "bytes": 3756
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/package.py",
+      "sha256": "de19312a30a8b0c87c9b73179f7aa30ac4857df5dde4055cc0b61f2a0d9cd44e",
+      "bytes": 15166
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-cervical-c1-c7-column-r2/selection.json",
+      "sha256": "c644cb4cc491fb77e9a3e23a19752df6a1d1b63ca91360d7775974729b35aeeb",
+      "bytes": 6123
+    }
+  ],
+  "producerVisualReview": "Reviewed native front, side and three-quarter views and separate registered anatomical section controls."
+}
